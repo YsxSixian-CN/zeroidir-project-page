@@ -2,9 +2,9 @@
 
 ZeroIDIR 论文的课程展示，包含论文图片的并排滑动对比、方法分步说明、Gamma 曲线、表格结果解读和 15 秒结果短片。
 
-- 原论文：[CVPR 2026](https://arxiv.org/abs/2605.11435)
+- 原论文：[CVF 会议论文](https://openaccess.thecvf.com/content/CVPR2026/papers/Jiang_ZeroIDIR_Zero-Reference_Illumination_Degradation_Image_Restoration_with_Perturbed_Consistency_Diffusion_CVPR_2026_paper.pdf) · [arXiv](https://arxiv.org/abs/2605.11435)
 - 原作者实现：[JianghaiSCU/ZeroIDIR](https://github.com/JianghaiSCU/ZeroIDIR)
-- 站点预期地址：[GitHub Pages](https://ysxsixian-cn.github.io/zeroidir-project-page/)
+- 站点地址：[GitHub Pages](https://ysxsixian-cn.github.io/zeroidir-project-page/)
 
 ## 本地预览
 
